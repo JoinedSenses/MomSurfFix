@@ -146,8 +146,7 @@
 				}
 				"linux"
 				{
-					"signature" "CGameMovement::TracePlayerBBox"
-					"read" "475"
+					"signature" "g_pEntityList_Symbol"
 				}
 			}
 			
@@ -156,12 +155,11 @@
 				"windows"
 				{
 					"signature" "CGameMovement::TryPlayerMove"
-					"read" "793"
+					"read" "1301"
 				}
 				"linux"
 				{
-					"signature" "CGameMovement::TryPlayerMove"
-					"read" "667"
+					"signature" "sm_pSingleton_Symbol"
 				}
 				
 				"read" "0"
@@ -176,8 +174,8 @@
 				}
 				"linux"
 				{
-					"signature" "CTraceFilterSimple::CTraceFilterSimple"
-					"read" "11"
+					"signature" "CTraceFilterSimple::vtable_Symbol"
+					"offset" "8"
 				}
 			}
 		}
@@ -214,7 +212,7 @@
 			"CGameMovement::TryPlayerMove"
 			{
 				"library"               "server"
-				"windows"               "\x55\x8B\xEC\x81\xEC\x2A\x01\x00\x00\x56\x57\x33\xC0"
+				"windows"               "\x55\x8B\xEC\x81\xEC\x6C\x01\x00\x00\x56\x33\xC0\x33\xF6\x57\x8B\xF9\x89\x45\xD0\x89\xBD\x30\xFF\xFF\xFF"
 				"linux"                 "@_ZN13CGameMovement13TryPlayerMoveEP6VectorP10CGameTracef"
 			}
 			
@@ -233,13 +231,31 @@
 			"CGameMovement::GetPlayerMaxs"
 			{
 				"library"               "server"
-				"linux"                 "@_ZNK13CGameMovement13GetPlayerMaxsEb"
+				"linux"                 "@_ZNK13CGameMovement13GetPlayerMaxsEv"
 			}
 			
 			"CGameMovement::GetPlayerMins"
 			{
 				"library"               "server"
-				"linux"                 "@_ZNK13CGameMovement13GetPlayerMinsEb"
+				"linux"                 "@_ZNK13CGameMovement13GetPlayerMinsEv"
+			}
+
+			"g_pEntityList_Symbol"
+			{
+				"library"               "server"
+				"linux"                 "@g_pEntityList"
+			}
+
+			"sm_pSingleton_Symbol"
+			{
+				"library"               "server"
+				"linux"                 "@_ZN11IMoveHelper13sm_pSingletonE"
+			}
+
+			"CTraceFilterSimple::vtable_Symbol"
+			{
+				"library"               "server"
+				"linux"                 "@_ZTV18CTraceFilterSimple"
 			}
 			
 			"malloc"
@@ -277,12 +293,12 @@
 			
 			"GetPlayerMaxs"
 			{
-				"windows"               "27"
+				"windows"               "9"
 			}
 			
 			"GetPlayerMins"
 			{
-				"windows"               "26"
+				"windows"               "8"
 			}
 			
 			"Malloc"
